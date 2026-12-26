@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "Build & Run",
+      "command": "bash",
+      "args": [
+        "-c",
+        "g++ -g -std=c++17 -I${workspaceFolder}/include ${workspaceFolder}/src/main.cpp ${workspaceFolder}/src/shader.cpp ${workspaceFolder}/src/glad.c -lglfw -lGL -ldl -o ${workspaceFolder}/main && ${workspaceFolder}/main"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "compiler: g++"
+    }
+  ]
+}

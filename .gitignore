@@ -1,0 +1,12 @@
+# Has its own repository
+/mandelbrot-set/
+
+# Compiled programs
+/*/main
+/*/executable
+
+# Files the programs don't use
+/*/assets/*.jpg
+/*/include/stb_image.h
+/*/src/stb_image.cpp
+/*/include/glm/
