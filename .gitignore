@@ -10,3 +10,8 @@
 /*/include/stb_image.h
 /*/src/stb_image.cpp
 /*/include/glm/
+
+# textures does use these
+!/textures/assets/container.jpg
+!/textures/include/stb_image.h
+!/textures/src/stb_image.cpp
